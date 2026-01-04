@@ -1,0 +1,51 @@
+
+{
+  "endpoint": "GET /api/v1/offers",
+  "query_params": {
+    "card_id": "Optional filter for specific card",
+    "category": "Optional filter for category (Dining, Travel, etc)",
+    "latitude": "Required for 'Near Me' feature",
+    "longitude": "Required for 'Near Me' feature",
+    "limit": "Default 20",
+    "offset": "For pagination"
+  },
+  "sample_response": {
+    "status": "success",
+    "count": 1,
+    "data": [
+      {
+        "id": "OFF-9921",
+        "merchant": {
+          "name": "Starbucks",
+          "logo": "https://cdn.cardperks.com/merchants/starbucks.png",
+          "distance_meters": 450
+        },
+        "bank": {
+          "name": "HDFC Bank",
+          "slug": "hdfc"
+        },
+        "offer_details": {
+          "title": "Buy One Get One Free",
+          "description": "BOGO on all handcrafted beverages every Friday.",
+          "category": "Dining",
+          "expiry": "2024-12-31"
+        },
+        "math": {
+          "discount_type": "bogo",
+          "value": 1,
+          "min_spend": 0,
+          "cap": null
+        },
+        "redemption": {
+          "type": "offline",
+          "instructions": "Show this screen at the billing counter and pay with HDFC Credit Card.",
+          "affiliate_url": null
+        }
+      }
+    ],
+    "pagination": {
+      "next": "/api/v1/offers?offset=20",
+      "total": 450
+    }
+  }
+}

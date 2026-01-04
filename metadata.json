@@ -1,0 +1,7 @@
+{
+  "name": "CardPerks - Indian Card Offers Aggregator",
+  "description": "A comprehensive platform to aggregate and discover offers, discounts, and rewards from all major Indian banks including HDFC, SBI, ICICI, and Axis.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
